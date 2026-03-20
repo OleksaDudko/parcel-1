@@ -1,0 +1,1 @@
+{"mappings":"ACAA","sources":["parcel-1.2c88f751.css","src/style.css"],"sourcesContent":["h1 {\n  color: red;\n}\n/*# sourceMappingURL=parcel-1.2c88f751.css.map */\n","h1{\r\n    color: red;\r\n}"],"names":[],"version":3,"file":"parcel-1.2c88f751.css.map"}
